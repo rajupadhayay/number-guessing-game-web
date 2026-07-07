@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <img
+            src="assets/number_guessing_game_logo_v2.png"
+            alt="Number Guessing Game Logo">
+
+        <h1>Number Guessing Game</h1>
+
+        <p>
+            Guess the secret number and challenge your luck!
+        </p>
+
+    </header>
+
+    <main>
+
+        <!-- ================= HOW TO PLAY ================= -->
+
+        <section id="game-info">
+
+            <h2>📖 How to Play</h2>
+
+            <ul>
+
+                <li>Choose a difficulty level.</li>
+
+                <li>Enter your guess.</li>
+
+                <li>Follow the hints to get closer to the secret number.</li>
+
+                <li>Keep trying until you guess the correct number.</li>
+
+                <li>Challenge yourself to finish in the fewest attempts.</li>
+
+            </ul>
+
+        </section>
+
+        <!-- ================= DIFFICULTY ================= -->
+
+        <section id="difficulty-selection">
+
+            <h2>🎮 Difficulty Selection</h2>
+
+            <button id="easy-btn" type="button">
+                Easy
+            </button>
+
+            <button id="medium-btn" type="button">
+                Medium
+            </button>
+
+            <button id="hard-btn" type="button">
+                Hard
+            </button>
+
+        </section>
+
+        <!-- ================= GAME AREA ================= -->
+
+        <section id="game-area">
+
+            <h2>🎯 Start Guessing</h2>
+
+            <p id="range">
+                Range: Select a difficulty level
+            </p>
+
+            <form id="guess-form">
+
+                <label for="number">
+
+                    Enter Your Guess
+
+                </label>
+
+                <input
+                    type="number"
+                    id="number"
+                    name="number"
+                    placeholder="Enter your guess">
+
+                <button
+                    id="guess-btn"
+                    type="submit">
+
+                    Guess
+
+                </button>
+
+            </form>
+
+            <p id="result">
+
+                Waiting for your guess...
+
+            </p>
+
+            <p id="attempts">
+
+                Attempts: 0
+
+            </p>
+
+            <button
+                id="play-again-btn"
+                type="button">
+
+                Play Again
+
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+
+            &copy; 2026 Number Guessing Game | Developed by Raj Upadhayay
+
+        </p>
+
+    </footer>
+    <script src="script.js"></script>
+
+</div>
+
+</body>
+</html>
